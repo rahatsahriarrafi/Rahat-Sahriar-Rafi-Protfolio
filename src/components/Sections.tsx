@@ -252,6 +252,7 @@ export function Achievements() {
           <div className="lg:order-2">
             <Reveal>
               <SectionLabel index="06" label="Achievements" />
+              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">01 / HackTheWeb CTF 2026</p>
               <h2 className="max-w-2xl font-display text-[clamp(2.4rem,5vw,3.5rem)] font-bold leading-[1.08]">
                 HackTheWeb CTF 2026
               </h2>
@@ -309,7 +310,7 @@ export function Achievements() {
         <div className="mt-20 grid items-center gap-10 border-t border-white/10 pt-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-12 md:mt-24 md:pt-16">
           <div>
             <Reveal>
-              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">03 / Hi Cyber Con 2026</p>
+              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">02 / Hi Cyber Con 2026</p>
               <h3 className="max-w-2xl font-display text-[clamp(2.2rem,4vw,3.25rem)] font-bold leading-[1.08]">
                 Hi Cyber Con 2026 International CTF
               </h3>
@@ -390,7 +391,7 @@ export function Achievements() {
 
           <div>
             <Reveal>
-              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">04 / BCS CTF 2026</p>
+              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">03 / BCS CTF 2026</p>
               <h3 className="font-display text-[clamp(2.2rem,4vw,3.25rem)] font-bold leading-[1.08]">BCS CTF 2026</h3>
               <p className="mt-5 text-base leading-7 text-mute md:text-lg">
                 A <strong className="text-paper">48-hour cybersecurity competition</strong> held from <strong className="text-paper">25 to 27 September 2026</strong> as part of BCS ICT Fest 2026, organised by the <strong className="text-paper">Bangladesh Computer Society</strong>. Two straight days of solving challenges, and our team finished <strong className="text-paper">21st globally</strong>.
@@ -433,7 +434,7 @@ export function Achievements() {
 
           <div className="lg:order-1">
             <Reveal>
-              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">05 / BUP CSE Fest 2026</p>
+              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">04 / BUP CSE Fest 2026</p>
               <h3 className="font-display text-[clamp(2.2rem,4vw,3.25rem)] font-bold leading-[1.08]">
                 BUP CSE Fest 2026 CTF Preliminary Round
               </h3>
@@ -488,7 +489,7 @@ export function Achievements() {
 
           <div>
             <Reveal>
-              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">06 / BDSec CTF 2026</p>
+              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">05 / BDSec CTF 2026</p>
               <h3 className="font-display text-[clamp(2.2rem,4vw,3.25rem)] font-bold leading-[1.08]">BDSec CTF 2026</h3>
               <p className="mt-5 text-base leading-7 text-mute md:text-lg">
                 Proud of <strong className="text-paper">Team NullX</strong> for earning <strong className="text-paper">62nd place out of 545 teams</strong> in BDSec CTF 2026 with <strong className="text-paper">1,640 points</strong>, placing us in the <strong className="text-paper">top 12%</strong> of all competing teams.
@@ -529,7 +530,7 @@ export function Achievements() {
 
           <div className="lg:order-1">
             <Reveal>
-              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">07 / Cyber Security Awareness Day 2026</p>
+              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">06 / Cyber Security Awareness Day 2026</p>
               <h3 className="font-display text-[clamp(2.2rem,4vw,3.25rem)] font-bold leading-[1.08]">
                 Certificate of Appreciation
               </h3>
