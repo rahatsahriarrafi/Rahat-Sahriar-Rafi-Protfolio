@@ -249,7 +249,6 @@ export function Achievements() {
     <section id="achievements" className="border-t border-line bg-[#100e0d]">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <Reveal>
-          <SectionLabel index="06" label="Achievements" />
           <h1 className="font-display max-w-4xl text-[clamp(2.6rem,6vw,4.25rem)] font-bold leading-[1.06] tracking-[-0.02em] text-[#ff6b16]">
             Achievements
           </h1>
