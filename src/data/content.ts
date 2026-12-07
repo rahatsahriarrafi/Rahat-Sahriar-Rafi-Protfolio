@@ -270,6 +270,11 @@ export const achievements: Achievement[] = [
     detail: "Daffodil International University, privacy-minded and local-first systems work.",
   },
   {
+    title: "HackTheWeb CTF 2026",
+    detail: "#3 in Bangladesh and #29 globally among 1,261 participants (5,150 pts, 25/30 solves).",
+    image: "/hacktheweb-ctf-2026-certificate.jpg",
+  },
+  {
     title: "HI Cyber Con 2026 CTF",
     detail: "Team NullX, 2nd in Bangladesh and 14th globally among 1,119 teams.",
     image: "/achieve-hicybercon-2026.jpg",

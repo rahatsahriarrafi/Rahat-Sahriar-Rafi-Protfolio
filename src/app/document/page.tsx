@@ -15,6 +15,7 @@ const documents = new Set([
   "bdsec-ctf-2026-result.png",
   "cbtp-certificate.png",
   "csad-2026-certificate.png",
+  "hacktheweb-ctf-2026-certificate.jpg",
 ]);
 
 function DocumentView() {

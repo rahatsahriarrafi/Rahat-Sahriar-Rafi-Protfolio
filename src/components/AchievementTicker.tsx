@@ -3,6 +3,7 @@
 import { useRef } from "react";
 
 const achievementHighlights = [
+  { value: "#3 · #29", label: "BD & Global · HackTheWeb CTF 2026", document: "/hacktheweb-ctf-2026-certificate.jpg" },
   { value: "2nd", label: "Bangladesh · HI Cyber Con 2026", document: "/achieve-hicybercon-2026.jpg" },
   { value: "14th", label: "Global · 1,119 teams", document: "/hicybercon-certificate.png" },
   { value: "#8", label: "Personal BCS CTF rank", document: "/bcs-ctf-2026-certificate.png" },

@@ -248,13 +248,71 @@ export function Achievements() {
   return (
     <section id="achievements" className="border-t border-line bg-[#100e0d]">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-        <div className="grid items-center gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:gap-12">
-          <div>
+        <div className="grid items-center gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12">
+          <div className="lg:order-2">
             <Reveal>
               <SectionLabel index="06" label="Achievements" />
               <h2 className="max-w-2xl font-display text-[clamp(2.4rem,5vw,3.5rem)] font-bold leading-[1.08]">
-                Hi Cyber Con 2026 International CTF
+                HackTheWeb CTF 2026
               </h2>
+              <p className="mt-5 max-w-2xl text-base leading-7 text-mute md:text-lg">
+                On <strong className="text-paper">5 December 2026</strong>, I competed solo in <strong className="text-paper">HackTheWeb CTF 2026</strong>, an individual web-security Capture the Flag competition organized by <strong className="text-paper">Peshawar Pentesters</strong> with 30 web challenges and 1,261 participants worldwide.
+              </p>
+              <p className="mt-3 max-w-2xl text-base leading-7 text-mute md:text-lg">
+                I finished <strong className="text-paper">#3 in Bangladesh</strong> and <strong className="text-paper">#29 globally</strong> with <strong className="text-paper">5,150 points</strong> (<strong className="text-paper">25/30 challenges solved</strong>).
+              </p>
+            </Reveal>
+
+            <div className="mt-8 grid grid-cols-2 gap-3 md:gap-4">
+              {[
+                { before: "", accent: "#3", after: "", label: "rank in Bangladesh" },
+                { before: "", accent: "#29", after: "", label: "global rank · 1,261 participants" },
+                { before: "25", accent: "/30", after: "", label: "web challenges solved" },
+                { before: "", accent: "5,150", after: "", label: "total score · points" },
+              ].map((metric) => (
+                <Reveal key={metric.label}>
+                  <article className="h-full rounded-2xl border border-white/10 bg-white/[0.025] p-4 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-signal/50 hover:shadow-lg hover:shadow-black/20 md:p-5">
+                    <p className="font-display text-3xl font-bold tracking-tight text-paper md:text-4xl">
+                      {metric.before}<span className="text-[#ff6b16]">{metric.accent}</span>{metric.after}
+                    </p>
+                    <p className="mt-1 text-xs leading-5 text-mute md:text-sm">{metric.label}</p>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-x-5 gap-y-3 text-xs leading-5 text-mute">
+              <span>Certificate ID: HTW26-FEAF-5CY3</span>
+              <a
+                className="inline-flex items-center gap-2 font-semibold text-paper underline decoration-[#ff6b16]/70 underline-offset-4 hover:text-[#ff6b16]"
+                href="https://lnkd.in/gUZv_hv4"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Verify certificate <ArrowUpRight size={14} />
+              </a>
+            </div>
+          </div>
+
+          <Reveal delay={0.08} className="lg:order-1">
+            <Image
+              src={asset("/hacktheweb-ctf-2026-certificate.jpg")}
+              alt="Rahat Sahriar Rafi’s HackTheWeb CTF 2026 Certificate of Participation organized by Peshawar Pentesters"
+              width={1024}
+              height={723}
+              className="w-full rounded-2xl border border-white/10"
+              sizes="(max-width: 1024px) 100vw, 55vw"
+            />
+          </Reveal>
+        </div>
+
+        <div className="mt-20 grid items-center gap-10 border-t border-white/10 pt-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-12 md:mt-24 md:pt-16">
+          <div>
+            <Reveal>
+              <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">03 / Hi Cyber Con 2026</p>
+              <h3 className="max-w-2xl font-display text-[clamp(2.2rem,4vw,3.25rem)] font-bold leading-[1.08]">
+                Hi Cyber Con 2026 International CTF
+              </h3>
               <p className="mt-5 max-w-2xl text-base leading-7 text-mute md:text-lg">
                 Proud to share that <strong className="text-paper">Team NullX secured 14th place globally among 1,119 teams</strong> at Hi Cyber Con 2026, competing in the <strong className="text-paper">Agentic AI Division</strong>. As Founder and Team Lead, I’m grateful to have led our dedicated team through this international competition.
               </p>
