@@ -286,7 +286,7 @@ export function Achievements() {
               <span>Certificate ID: HTW26-FEAF-5CY3</span>
               <a
                 className="inline-flex items-center gap-2 font-semibold text-paper underline decoration-[#ff6b16]/70 underline-offset-4 hover:text-[#ff6b16]"
-                href="https://lnkd.in/gUZv_hv4"
+                href="https://www.peshawarpentesters.org/verify"
                 target="_blank"
                 rel="noreferrer"
               >
