@@ -248,14 +248,20 @@ export function Achievements() {
   return (
     <section id="achievements" className="border-t border-line bg-[#100e0d]">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12">
+        <Reveal>
+          <SectionLabel index="06" label="Achievements" />
+          <h1 className="font-display max-w-4xl text-[clamp(2.6rem,6vw,4.25rem)] font-bold leading-[1.06] tracking-[-0.02em] text-[#ff6b16]">
+            Achievements
+          </h1>
+        </Reveal>
+
+        <div className="mt-12 grid items-center gap-10 border-t border-white/10 pt-12 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12 md:mt-16 md:pt-16">
           <div className="lg:order-2">
             <Reveal>
-              <SectionLabel index="06" label="Achievements" />
               <p className="mb-3 font-mono-label text-sm font-bold text-[#ff6b16]">01 / HackTheWeb CTF 2026</p>
-              <h2 className="max-w-2xl font-display text-[clamp(2.4rem,5vw,3.5rem)] font-bold leading-[1.08]">
+              <h3 className="font-display text-[clamp(2.2rem,4vw,3.25rem)] font-bold leading-[1.08]">
                 HackTheWeb CTF 2026
-              </h2>
+              </h3>
               <p className="mt-5 max-w-2xl text-base leading-7 text-mute md:text-lg">
                 On <strong className="text-paper">5 December 2026</strong>, I competed solo in <strong className="text-paper">HackTheWeb CTF 2026</strong>, an individual web-security Capture the Flag competition organized by <strong className="text-paper">Peshawar Pentesters</strong> with 30 web challenges and 1,261 participants worldwide.
               </p>
