@@ -108,11 +108,30 @@ export function Hero() {
             <h1>
               <span className="name-line">{profile.name}</span>
             </h1>
-            <p className="hero-role">Founder of Team NullX</p>
+            <p className="hero-role">
+              Founder of{" "}
+              <a
+                href="https://www.facebook.com/teamnullx"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#dc987c]"
+              >
+                Team NullX
+              </a>
+            </p>
             <p className="hero-credential">| CBTP</p>
             <div className="hero-description">
               <p>
-                I explore systems, practice cybersecurity,<br className="desktop-break" /> and lead Team NullX as a CBTP-certified professional.
+                I explore systems, practice cybersecurity,<br className="desktop-break" /> and lead{" "}
+                <a
+                  href="https://www.facebook.com/teamnullx"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-paper underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#dc987c]"
+                >
+                  Team NullX
+                </a>{" "}
+                as a CBTP-certified professional.
               </p>
               <div className="hero-socials" aria-label="Social media links">
                 {socialLinks.map((link) => (
@@ -169,7 +188,17 @@ export function Hero() {
             <span className="scroll-line" /> Scroll to discover{" "}
             <ArrowDown size={13} />
           </a>
-          <span>Building &amp; competing with Team NullX</span>
+          <span>
+            Building &amp; competing with{" "}
+            <a
+              href="https://www.facebook.com/teamnullx"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#dc987c]"
+            >
+              Team NullX
+            </a>
+          </span>
           <span className="hero-edition">An ongoing exploration ↗</span>
         </div>
       </section>
