@@ -114,7 +114,7 @@ export function Hero() {
                 href="https://www.facebook.com/teamnullx"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#dc987c]"
+                className="text-[#dc987c] underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#f4c0a8]"
               >
                 Team NullX
               </a>
@@ -127,7 +127,7 @@ export function Hero() {
                   href="https://www.facebook.com/teamnullx"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-paper underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#dc987c]"
+                  className="text-[#dc987c] underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#f4c0a8]"
                 >
                   Team NullX
                 </a>{" "}
@@ -194,7 +194,7 @@ export function Hero() {
               href="https://www.facebook.com/teamnullx"
               target="_blank"
               rel="noopener noreferrer"
-              className="underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#dc987c]"
+              className="text-[#dc987c] underline decoration-[#dc987c]/60 underline-offset-4 transition-colors hover:text-[#f4c0a8]"
             >
               Team NullX
             </a>
